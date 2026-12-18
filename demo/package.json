@@ -1,0 +1,1 @@
+{"dependencies":{"@stellar/stellar-sdk":"^17.5.0"},"description":"OrbitTab end-to-end demo on Stellar testnet","name":"orbittab-demo","private":true,"scripts":{"demo":"node demo.mjs"},"type":"module","version":"0.1.0"}
